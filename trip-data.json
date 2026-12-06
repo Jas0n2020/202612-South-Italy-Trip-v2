@@ -84,18 +84,18 @@
           "type": "transport"
         },
         {
-          "time": "12:30",
-          "text": "<span class='schedule-label'><a href=\"https://www.google.com/maps/search/?api=1&query=Colosseum%2C%20Piazza%20del%20Colosseo%2C%201%2C%2000184%20Roma%20RM%2C%20Italy\" target=\"_blank\" rel=\"noopener\">Colosseum (罗马斗兽场)</a><br><small style=\"color: #b84635; font-weight: 800;\">11月26号 预约/买票&nbsp;&nbsp;€18</small></span> <button class='tip-btn' data-tip-key='colosseum'>TIPS</button><br><small>拟订 12:30 - 14:00，待预约确认</small>",
+          "time": "13:00",
+          "text": "<span class='schedule-label'><a href=\"https://www.google.com/maps/search/?api=1&query=Colosseum%2C%20Piazza%20del%20Colosseo%2C%201%2C%2000184%20Roma%20RM%2C%20Italy\" target=\"_blank\" rel=\"noopener\">Colosseum (罗马斗兽场)</a><br><small style=\"color: #b84635; font-weight: 800;\">已购票 · 26/12/2026 13:00 · Full Experience 阁楼票（Attic）</small></span> <button class='tip-btn' data-tip-key='colosseum'>TIPS</button><br><small>12:45前到斗兽场入口；13:00入场，13:30前到二层书店附近阁楼集合点；参观约90分钟</small>",
           "type": "spot"
         },
         {
-          "time": "14:00",
-          "text": "<span class='schedule-label'><a href=\"https://www.google.com/maps/search/?api=1&query=Roman%20Forum%2C%20Rome%2C%20Italy\" target=\"_blank\" rel=\"noopener\">Roman Forum (罗马广场)</a></span> <button class='tip-btn' data-tip-key='roman-forum'>TIPS</button><br><small>14:00 - 15:15；与帕拉蒂尼山为同一古迹区，15:30 停止入场</small>",
+          "time": "14:45左右",
+          "text": "<span class='schedule-label'><a href=\"https://www.google.com/maps/search/?api=1&query=Roman%20Forum%2C%20Rome%2C%20Italy\" target=\"_blank\" rel=\"noopener\">Roman Forum (罗马广场)</a></span> <button class='tip-btn' data-tip-key='roman-forum'>TIPS</button><br><small>14:45 - 15:30；选择性参观，与帕拉蒂尼山为同一古迹区，15:30 停止入场</small>",
           "type": "spot"
         },
         {
-          "time": "15:15",
-          "text": "<span class='schedule-label'><a href=\"https://www.google.com/maps/search/?api=1&query=Palatine%20Hill%2C%20Rome%2C%20Italy\" target=\"_blank\" rel=\"noopener\">Palatine Hill (帕拉蒂尼山)</a></span> <button class='tip-btn' data-tip-key='palatine-hill'>TIPS</button><br><small>15:15 - 16:15，预留离场时间；古迹区 16:30 关闭</small>",
+          "time": "15:30左右",
+          "text": "<span class='schedule-label'><a href=\"https://www.google.com/maps/search/?api=1&query=Palatine%20Hill%2C%20Rome%2C%20Italy\" target=\"_blank\" rel=\"noopener\">Palatine Hill (帕拉蒂尼山)</a></span> <button class='tip-btn' data-tip-key='palatine-hill'>TIPS</button><br><small>15:30 - 16:15，预留离场时间；古迹区 16:30 关闭</small>",
           "type": "spot"
         },
         {

@@ -56,6 +56,17 @@ const DEC26_TIP_CONTENTS = {
   "colosseum": {
     title: "Colosseum 斗兽场 TIPS",
     content: `
+      <section style="border-left:4px solid #b84635;padding:12px 16px;background:#fff3ec;margin-bottom:24px;">
+      <h4 style="margin-top:0;color:#b84635;">已购票 · 2026年12月26日13:00｜阁楼票（Attic）</h4>
+      <p><strong>Full Experience Ticket with Entry to the Attic of the Colosseum</strong>，可进入斗兽场阁楼及一、二层。</p>
+      <ol>
+        <li><strong>12:45前到斗兽场入口</strong>：门票要求至少提前15分钟到达；携带入场票和有效带照片身份证件，预留安检时间。</li>
+        <li><strong>13:00按预约时间入场</strong>：斗兽场仅可在所订日期、时间入场一次，参观时长为90分钟。</li>
+        <li><strong>13:30前到阁楼集合点</strong>：集合点在<strong>二层书店附近（second level near the bookshop）</strong>。票面要求在预约入场时间后30分钟内到达；进入后先确认集合点，别先在其他展区逛太久，迟到不能登阁楼。</li>
+      </ol>
+      <p><strong>包含：</strong>阁楼、斗兽场一层和二层，以及罗马广场＋帕拉蒂尼山、展览、博物馆和SUPER Sites（具体开放以现场为准）。<strong>不包含：</strong>地下层、竞技场Arena、Commodus Passage和金宫Domus Aurea。</p>
+      <p>罗马广场＋帕拉蒂尼山可在斗兽场参观当天、前一天或后一天入场一次；票面注明总有效期为连续2天，不代表可以重复进出。当天计划14:45左右前往，选择性看重点，注意古迹区15:30停止入场、16:30关闭的行程提醒。</p>
+      </section>
       <h4>古罗马斗兽场 (Colosseum)</h4>
       <p>斗兽场原名弗拉维圆形剧场（Flavian Amphitheatre），由韦帕芗皇帝于公元72年兴建，并在其子提图斯统治期间的公元80年落成。它是罗马帝国向世人展示工程奇迹和政治手腕的舞台。</p>
       <ul><li><b>血腥与娱乐的交织</b>：开幕式连续庆祝了100天，屠杀了数千只野兽和数百名角斗士。这里不仅有角斗士生死对决，还有模拟海战（将 arena 临时注水）、人兽搏斗甚至公开处决。</li><li><b>阶级森严的座位表</b>：5万至8万名观众的座位按社会地位严格划分。底层属于皇帝、元老和贵族；最高层则留给平民和妇女。古罗马人用这种方式提醒所有人：帝国的秩序井然。</li></ul>
