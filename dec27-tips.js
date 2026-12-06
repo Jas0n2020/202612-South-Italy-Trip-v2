@@ -2,6 +2,16 @@ const DEC27_TIP_CONTENTS = {
   "vatican-museums": {
     title: "Vatican Museums 梵蒂冈博物馆 TIPS",
     content: `
+
+      <section style="border-left:4px solid #b84635;padding:12px 16px;background:#fff3ec;margin-bottom:24px;">
+        <h4 style="margin-top:0;color:#b84635;">已预约 · 12月27日09:30｜重要入场提醒</h4>
+        <ol>
+          <li><strong>09:00到达 Viale Vaticano 博物馆主入口。</strong>凭证要求提前30分钟，别等到09:15。</li>
+          <li>到<strong>主入口右侧的预约专用队伍</strong>，向工作人员出示预约凭证。无需加入未预约游客的普通入场队伍，但仍须通过安检，现场可能等候。</li>
+          <li>通过安检后，到<strong>VISITE GUIDATE（导览柜台）换取入场票</strong>，再按凭证前往<strong>CORRIDOIO 2 / PASSAGEWAY 2</strong>集合，领取耳机并与导游会合。</li>
+        </ol>
+        <p>本次为<strong>意大利语真人导览团</strong>，不是自助语音导览；2人共€40（每人导览€18.50＋团体耳机€1.50）。当日基础门票免费，所付为导览服务和耳机费用。请将凭证离线保存。</p>
+      </section>
       <h4>梵蒂冈博物馆 (Vatican Museums / Musei Vaticani)</h4>
       <p>世界上集藏最丰厚的博物馆之一，即使走马观花，直奔最顶级的“四大必看区”即可：</p>
       <h4>拉斐尔画室 (Raphael Rooms / Stanze di Raffaello)：</h4>
@@ -32,6 +42,19 @@ const DEC27_TIP_CONTENTS = {
   "saint-peters-basilica": {
     title: "Saint Peter’s Basilica 圣彼得大教堂 TIPS",
     content: `
+
+      <section style="border-left:4px solid #b84635;padding:12px 16px;background:#fff3ec;margin-bottom:24px;">
+        <h4 style="margin-top:0;color:#b84635;">已预约 · 12月27日｜先登顶，再参观教堂</h4>
+        <p><strong>13:30 Dome with lift（电梯登顶） → 14:30 Basilica（教堂参观）</strong>；2位成人，共€44。套餐已含教堂和数字语音导览，无需另买教堂预约服务。</p>
+        <h4>三项重要报到时间</h4>
+        <ol>
+          <li><strong>建议12:45–13:00到达。</strong>从 <a href="https://www.google.com/maps/search/?api=1&amp;query=Via%20di%20Porta%20Angelica%2C%20Vatican%20City" target="_blank" rel="noopener">Via di Porta Angelica（C点）</a> 进入线上预约专用路线，靠右行走，经过 Porta Sant’Anna 后跟随预约标识，找<strong>黄色背心工作人员</strong>。</li>
+          <li><strong>13:00前到广场 D点 Gazebo 核验二维码，然后通过安检。</strong>先验码，再前往柱廊下的警方安检。每人准备好自己的入场二维码；预约不等于免安检或完全免排队。</li>
+          <li><strong>13:15前到 I点 Lambertini电梯入口，再次核验二维码。</strong>安检后沿<strong>VIOLET 紫色路线</strong>进入教堂内的指定电梯入口；邮件要求至少提前15分钟到达，勿将13:15当作到广场的时间。</li>
+        </ol>
+        <p>13:30先乘电梯至露台，之后登顶仍需攀爬约320级台阶。参观完穹顶，按现场指示经 Sobieski电梯（H点）或楼梯下行，再于14:30继续自由参观教堂，数字语音导览约60分钟。不是安检后任意安排登顶时间。</p>
+        <p>预计15:30–16:00结束，随后去圣天使堡看外观，再到翁贝托一世桥拍日落和蓝调夜景；实际节奏以安检、登顶及参观进度为准。</p>
+      </section>
       <h4>圣彼得大教堂 (St. Peter's Basilica / Basilica di San Pietro)</h4>
       <p>天主教世界最大的教堂，内部的建筑尺度与奢华艺术品令人叹为观止。</p>
       <h4>镇馆“三大宝”：</h4>
