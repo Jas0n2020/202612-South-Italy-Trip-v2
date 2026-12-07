@@ -74,13 +74,18 @@
           "type": "transport"
         },
         {
-          "time": "09:00",
-          "text": "<span class='schedule-label'><a href=\"https://www.google.com/maps/search/?api=1&query=Galleria%20Borghese%2C%20Piazzale%20Scipione%20Borghese%2C%205%2C%20Rome%2C%20Italy\" target=\"_blank\" rel=\"noopener\">Galleria Borghese (博尔盖塞美术馆)</a><br><small>09:00 - 11:00 <span style=\"color: #b84635; font-weight: 800;\">拟安排，待购票确认</span></small></span> <button class='tip-btn' data-tip-key='borghese-gallery'>TIPS</button>",
+          "time": "09:10",
+          "text": "到达博尔盖塞美术馆，准备安检及入场；具体提前到场要求以票面为准。",
+          "type": "transport"
+        },
+        {
+          "time": "09:30",
+          "text": "<span class='schedule-label'><a href=\"https://www.google.com/maps/search/?api=1&query=Galleria%20Borghese%2C%20Piazzale%20Scipione%20Borghese%2C%205%2C%20Rome%2C%20Italy\" target=\"_blank\" rel=\"noopener\">Galleria Borghese (博尔盖塞美术馆)</a><br><small>09:30入场 <span style=\"color: #b84635; font-weight: 800;\">已购票确认 · 09:10到馆，预留安检及入场准备时间</span></small></span> <button class='tip-btn' data-tip-key='borghese-gallery'>TIPS</button>",
           "type": "spot"
         },
         {
-          "time": "11:00",
-          "text": "前往斗兽场区域，午餐；按最终预约时间提前抵达安检",
+          "time": "参观结束后",
+          "text": "前往斗兽场区域并午餐；已订13:00斗兽场阁楼票，12:45前抵达入口。",
           "type": "transport"
         },
         {
